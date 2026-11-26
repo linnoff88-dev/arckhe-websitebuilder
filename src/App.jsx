@@ -241,7 +241,7 @@ export default function App() {
           <CommunityIllustration />
 
           <motion.a
-            href="https://inema.vip"
+            href="https://ARCKHÉ.vip"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold"
@@ -253,7 +253,7 @@ export default function App() {
             whileHover={{ boxShadow: '0 6px 30px var(--accent-glow)', scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
           >
-            Acessar inema.vip
+            Acessar ARCKHÉ.vip
             <ArrowDownRight size={14} style={{ transform: 'rotate(-45deg)' }} />
           </motion.a>
         </motion.div>

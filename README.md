@@ -2,7 +2,7 @@
 
 Uma ferramenta web que guia vocêÂª em 5 passos simples e gera um prompt otimizado para colar em qualquer builder de IA (Lovable, Bolt, v0 e outros).
 
-**Demo:** [inema.vip](https://inema.vip)
+**Demo:** [ARCKHÉ.vip](https://ARCKHÉ.vip)
 
 ---
 
@@ -90,7 +90,7 @@ src/
 
 ```bash
 # Clonar o repositêÂ³rio
-git clone https://github.com/inematds/websitebuilder.git
+git clone https://github.com/linnoff88-dev/websitebuilder.git
 cd websitebuilder
 
 # Instalar dependêÂªncias
@@ -163,7 +163,7 @@ Pick a color palette that feels right for this type of business...
 
 Quer ir mais fundo em IA, automaêÂ§êÂµes e sites que funcionam de verdade?
 
-**[inema.vip](https://inema.vip)**
+**[ARCKHÉ.vip](https://ARCKHÉ.vip)**
 
 ---
 

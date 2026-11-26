@@ -222,7 +222,7 @@ export default function CommunityIllustration() {
             fill="#b8b8c4"
             opacity="0.7"
           >
-            inema.vip
+            ARCKHÉ.vip
           </text>
         </g>
 
