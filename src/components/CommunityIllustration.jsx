@@ -237,7 +237,7 @@ export default function CommunityIllustration() {
             fontSize="9" fontWeight="600" fontFamily="Inter, sans-serif"
             fill="#c084fc"
           >
-            IA · Automação · Sites
+            IA · Automaçêo · Sites
           </text>
         </g>
       </svg>

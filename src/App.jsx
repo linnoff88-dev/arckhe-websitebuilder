@@ -112,7 +112,7 @@ export default function App() {
           <textarea
             className="input-glow"
             rows={3}
-            placeholder="ex: Uma landing page para minha clínica odontológica em São Paulo que oferece clareamento e estética dental..."
+            placeholder="ex: Uma landing page para minha clínica odontológica em Sêo Paulo que oferece clareamento e estética dental..."
             value={description}
             onChange={(e) => setDescription(e.target.value)}
           />
@@ -165,8 +165,8 @@ export default function App() {
         <motion.section className="py-2" {...inView}>
           <StepHeader
             n={5}
-            title="O que o botão deve dizer?"
-            sub="A ação principal que você quer que os visitantes façam"
+            title="O que o botêo deve dizer?"
+            sub="A açêo principal que você quer que os visitantes façam"
           />
           <input
             type="text"

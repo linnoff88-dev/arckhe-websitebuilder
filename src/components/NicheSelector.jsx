@@ -33,7 +33,7 @@ export default function NicheSelector({ selected, custom, onSelect, onCustomChan
       <input
         type="text"
         className="input-glow"
-        placeholder="Ou digite outra opção..."
+        placeholder="Ou digite outra opçêo..."
         value={custom}
         onChange={(e) => onCustomChange(e.target.value)}
         style={{ borderRadius: 12 }}

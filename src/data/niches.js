@@ -1,6 +1,6 @@
 export const niches = [
   { emoji: '🎨', label: 'Agência de Web Design' },
-  { emoji: '🤖', label: 'IA / Automação' },
+  { emoji: '🤖', label: 'IA / Automaçêo' },
   { emoji: '🦷', label: 'Dentista' },
   { emoji: '💻', label: 'Produto SaaS' },
   { emoji: '🏠', label: 'Imóveis' },
