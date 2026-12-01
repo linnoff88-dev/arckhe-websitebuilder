@@ -4,7 +4,7 @@
 
 /* ── CSS Custom Properties ─────────────────────────────── */
 :root {
-  --bg:              #0c0c10;
+  --bg:              #0a0a14;
   --surface:         #16161c;
   --surface-raised:  #1e1e26;
   --surface-hover:   #25252f;
@@ -74,7 +74,7 @@ body {
     linear-gradient(var(--surface), var(--surface)) padding-box,
     conic-gradient(
       from var(--angle),
-      #8b6cff, #c084fc, #f472b6, #fb923c, #facc15,
+      #8b6cff, #c084fc, #f472b6, #fb923c, #6c67bd,
       #4ade80, #22d3ee, #818cf8, #8b6cff
     ) border-box;
   animation: rotate-angle 4s linear infinite;
@@ -86,7 +86,7 @@ body {
     linear-gradient(#ffffff, #ffffff) padding-box,
     conic-gradient(
       from var(--angle),
-      #8b6cff, #c084fc, #f472b6, #fb923c, #facc15,
+      #8b6cff, #c084fc, #f472b6, #fb923c, #6c67bd,
       #4ade80, #22d3ee, #818cf8, #8b6cff
     ) border-box;
   animation: rotate-angle 4s linear infinite;
@@ -102,9 +102,9 @@ body {
   height: 2px;
   background: linear-gradient(
     90deg,
-    #8b6cff, #c084fc, #f472b6, #fb923c, #facc15,
+    #8b6cff, #c084fc, #f472b6, #fb923c, #6c67bd,
     #4ade80, #22d3ee, #818cf8, #c084fc, #f472b6,
-    #fb923c, #facc15, #8b6cff
+    #fb923c, #6c67bd, #8b6cff
   );
   background-size: 200% 100%;
   animation: rainbow-move 4s linear infinite;

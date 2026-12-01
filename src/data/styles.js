@@ -34,7 +34,7 @@ export const styles = [
     label: 'Divertido & Suave',
     bg: '#fefce8',
     accent: '#8b5cf6',
-    navBg: '#fef9c3',
+    navBg: '#6c67bd',
     cardBg: '#fdf4ff',
     description:
       'Playful and soft. Pastel yellows and lavenders, rounded shapes, friendly and approachable vibe.',
